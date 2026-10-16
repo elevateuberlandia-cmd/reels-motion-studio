@@ -1,0 +1,17 @@
+{
+  "duration": 67,
+  "cues": 26,
+  "sample_rate": 48000,
+  "normalization": {
+    "input_i": "-21.69",
+    "input_tp": "-5.39",
+    "input_lra": "5.10",
+    "input_thresh": "-31.97",
+    "output_i": "-15.99",
+    "output_tp": "-1.50",
+    "output_lra": "4.50",
+    "output_thresh": "-26.24",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    "11 cenas contínuas, 190 palavras preservadas, fontes locais carregadas",
+    "legendas exclusivas e dentro da área segura em 2262 instantes (30 fps + bordas)",
+    "conflito visível aos 3 s, HOJE separado do mês e CTA final dentro da área segura",
+    "depoimentos separados das assinaturas, título e avatar inteiros no enquadramento",
+    "quadros idênticos após seek fora de ordem nos cinco pontos de regressão",
+    "prévia móvel: áudio de 67 s, play/pause, seek, retomada, HTTP Range e guia de segurança",
+    "nenhum erro JavaScript ou recurso obrigatório ausente"
+  ],
+  "timelineScan": {
+    "examined": 2262,
+    "maxCaptionLines": 2,
+    "failures": []
+  },
+  "layout": {
+    "hookVisible": true,
+    "todaySeparated": true,
+    "ctaVisible": true,
+    "ctaInside": true,
+    "finalScene": "block"
+  }
+}

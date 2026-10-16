@@ -1,0 +1,12 @@
+{
+  "fps": 30,
+  "frames": 2010,
+  "duration": 67,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "color": "bt709",
+  "audio": "mix.wav",
+  "output": "reel.mp4"
+}
