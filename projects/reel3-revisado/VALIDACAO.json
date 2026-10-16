@@ -1,0 +1,163 @@
+{
+  "video": {
+    "duration": 65.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 1977,
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "color_space": "bt709",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "shared_aac_packets": "identical",
+    "full_decode": "passed",
+    "integrated_LUFS": -15.94,
+    "true_peak_dBTP": -1.3,
+    "size_bytes": 23408737,
+    "sha256": "efadfed1127afecff23850c1babfc484ee21fa64b0b92ee04c9b258956249d68"
+  },
+  "project": {
+    "typeBounds": [
+      {
+        "t": 0.29,
+        "words": [
+          {
+            "text": "SEU",
+            "left": 88.89873504638672,
+            "right": 350.3735580444336
+          },
+          {
+            "text": "ANÚNCIO",
+            "left": 358.7728576660156,
+            "right": 1015.4216613769531
+          }
+        ]
+      },
+      {
+        "t": 0.32,
+        "words": [
+          {
+            "text": "SEU",
+            "left": 90.30375671386719,
+            "right": 351.85679626464844
+          },
+          {
+            "text": "ANÚNCIO",
+            "left": 367.7393798828125,
+            "right": 1009.623046875
+          }
+        ]
+      },
+      {
+        "t": 0.4,
+        "words": [
+          {
+            "text": "SEU",
+            "left": 87.72396087646484,
+            "right": 349.48555755615234
+          },
+          {
+            "text": "ANÚNCIO",
+            "left": 377.55426025390625,
+            "right": 995.6028442382812
+          }
+        ]
+      },
+      {
+        "t": 0.5,
+        "words": [
+          {
+            "text": "SEU",
+            "left": 87.98412322998047,
+            "right": 350.00646209716797
+          },
+          {
+            "text": "ANÚNCIO",
+            "left": 382.61181640625,
+            "right": 992.2586669921875
+          }
+        ]
+      },
+      {
+        "t": 24.69,
+        "words": [
+          {
+            "text": "DESSA VEZ",
+            "left": 78.53497314453125,
+            "right": 1001.4650268554688
+          }
+        ]
+      },
+      {
+        "t": 24.78,
+        "words": [
+          {
+            "text": "DESSA VEZ",
+            "left": 100.79679107666016,
+            "right": 979.2031631469727
+          }
+        ]
+      },
+      {
+        "t": 25.24,
+        "words": [
+          {
+            "text": "DESSA VEZ",
+            "left": 98.11283111572266,
+            "right": 991.2671890258789
+          },
+          {
+            "text": "é",
+            "left": 137.99510192871094,
+            "right": 218.6886749267578
+          },
+          {
+            "text": "diferente",
+            "left": 246.5272216796875,
+            "right": 966.0852661132812
+          }
+        ]
+      },
+      {
+        "t": 25.35,
+        "words": [
+          {
+            "text": "DESSA VEZ",
+            "left": 90.23501586914062,
+            "right": 987.5849914550781
+          },
+          {
+            "text": "é",
+            "left": 130.3046417236328,
+            "right": 211.37725830078125
+          },
+          {
+            "text": "diferente",
+            "left": 253.66531372070312,
+            "right": 947.9660949707031
+          }
+        ]
+      }
+    ],
+    "status": "passed",
+    "sceneCount": 11,
+    "cueCount": 116,
+    "captionChunks": 74,
+    "audioClock": {
+      "t": 10.607943,
+      "audio": 10.617096,
+      "src": "http://127.0.0.1:45441/assets/mix.m4a",
+      "paused": false
+    },
+    "ending": {
+      "visible": true,
+      "summaryOpacity": "0",
+      "cta": "FALE NO DIRECT"
+    },
+    "errors": [],
+    "deterministicScenes": 11,
+    "alignmentRegeneration": "passed",
+    "encoderErrorHandling": "passed"
+  }
+}

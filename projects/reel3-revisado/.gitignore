@@ -1,0 +1,6 @@
+build/
+review/
+assets/env.raw
+tools/node_modules/
+__pycache__/
+.venv/
